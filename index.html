@@ -440,7 +440,7 @@
 .hero-role {
   display: block;
   font-size: clamp(34px, 4.8vw, 60px);
-  font-weight: 800;
+  font-weight: 800; 
   color: #ffffff; /* সাদা রঙে CPA Marketer */
 }
 
@@ -451,6 +451,27 @@
   color: #5b9cf8; /* উজ্জ্বল নীল রঙে Julfiker Rahman Faruk */
   margin-top: 6px;
 }
+ .skill-icon {
+  width: 30px;
+  height: 30px;
+  min-width: 30px;
+  border-radius: 8px;
+  background-color: rgba(37, 99, 235, 0.12);
+  color: #2563eb;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.skill-icon svg,
+.skill-card svg {
+  width: 16px !important;
+  height: 16px !important;
+  max-width: 16px !important;
+  max-height: 16px !important;
+  display: block;
+}    
         @media (max-width: 850px) {
             .hero, .about {
                 grid-template-columns: 1fr;
