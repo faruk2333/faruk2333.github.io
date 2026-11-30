@@ -876,7 +876,57 @@
     <a href="#contact" class="pfc-btn">Contact Me →</a>
   </div>
 </div>
+.jf-grow-banner {
+  max-width: 1140px;
+  margin: 36px auto;
+  padding: 36px 40px;
+  border-radius: 18px;
+  background: linear-gradient(90deg, #1d6ef2 0%, #0a56d0 100%);
+  box-shadow: 0 14px 30px rgba(13, 86, 208, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
 
+.jf-grow-banner-title {
+  margin: 0 0 8px 0;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.jf-grow-banner-subtitle {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.jf-grow-banner-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 22px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #1d6ef2;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+@media (max-width: 820px) {
+  .jf-grow-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px 24px;
+  }
+}
     <section id="contact" class="cta-banner">
         <h2>Let's Work Together</h2>
         <p>Have a project or freelance task? Reach out directly via WhatsApp or Email.</p>
