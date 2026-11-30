@@ -1,4 +1,4 @@
- <!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
@@ -322,24 +322,19 @@
             box-shadow: 0 12px 25px rgba(0,0,0,0.06);
         }
 
-       .icon-box {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background-color: rgba(29, 112, 245, 0.12);
-  border: 1px solid rgba(29, 112, 245, 0.25);
-  color: #1d70f5;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 16px;
-}
-
-.service-icon {
-  width: 22px;
-  height: 22px;
-  display: block;
-}
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            background: rgba(29, 140, 248, 0.1);
+            color: var(--primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
 
         .card h3 {
             font-size: 20px;
@@ -440,7 +435,7 @@
 .hero-role {
   display: block;
   font-size: clamp(34px, 4.8vw, 60px);
-  font-weight: 800; 
+  font-weight: 800;
   color: #ffffff; /* সাদা রঙে CPA Marketer */
 }
 
@@ -451,27 +446,6 @@
   color: #5b9cf8; /* উজ্জ্বল নীল রঙে Julfiker Rahman Faruk */
   margin-top: 6px;
 }
- .skill-icon {
-  width: 30px;
-  height: 30px;
-  min-width: 30px;
-  border-radius: 8px;
-  background-color: rgba(37, 99, 235, 0.12);
-  color: #2563eb;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.skill-icon svg,
-.skill-card svg {
-  width: 16px !important;
-  height: 16px !important;
-  max-width: 16px !important;
-  max-height: 16px !important;
-  display: block;
-}    
         @media (max-width: 850px) {
             .hero, .about {
                 grid-template-columns: 1fr;
@@ -552,216 +526,71 @@
         </div>
     </section>
 
-    <div class="grid-3">
-  <!-- 1. Digital & Facebook Marketing -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-      </svg>
-    </div>
-    <h3>Facebook Marketing &amp; Ads</h3>
-    <p>Page growth, audience targeting, Meta Pixel setup, ad campaign management and performance optimization.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 2. Website & Blog SEO -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        <path d="M8 11h6"></path>
-        <path d="M11 8v6"></path>
-      </svg>
-    </div>
-    <h3>Website SEO</h3>
-    <p>Keyword research, on-page optimization, content structure, and organic search growth for blogs and websites.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 3. Pinterest Marketing -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 2a10 10 0 0 0-3.64 19.31c-.05-.82-.1-2.08.02-2.98.11-.81.72-4.63.72-4.63s-.18-.37-.18-.91c0-.85.5-1.49 1.11-1.49.52 0 .78.39.78.87 0 .53-.34 1.32-.51 2.05-.15.61.31 1.11.91 1.11 1.09 0 1.93-1.15 1.93-2.81 0-1.47-1.06-2.5-2.57-2.5-1.75 0-2.78 1.31-2.78 2.67 0 .53.2 1.1.46 1.41.05.06.06.12.04.18-.05.2-.16.62-.18.71-.03.12-.1.14-.22.09-.82-.38-1.33-1.58-1.33-2.54 0-2.07 1.5-3.97 4.34-3.97 2.28 0 4.05 1.62 4.05 3.79 0 2.26-1.43 4.08-3.41 4.08-.67 0-1.29-.35-1.51-.76l-.41 1.56c-.15.57-.55 1.29-.82 1.72A10 10 0 1 0 12 2z"></path>
-      </svg>
-    </div>
-    <h3>Pinterest Marketing</h3>
-    <p>Niche boards, keyword-rich pins, and consistent pinning workflows to drive organic traffic.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 4. Data Entry & Excel -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-        <line x1="3" y1="9" x2="21" y2="9"></line>
-        <line x1="3" y1="15" x2="21" y2="15"></line>
-        <line x1="9" y1="3" x2="9" y2="21"></line>
-        <line x1="15" y1="3" x2="15" y2="21"></line>
-      </svg>
-    </div>
-    <h3>Data Entry &amp; Excel</h3>
-    <p>Clean spreadsheets, lead lists, data formatting, web research, and organized reporting.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 5. Graphic Design & Affiliate Promotion -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
-        <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
-        <path d="M2 2l7.586 7.586"></path>
-        <circle cx="11" cy="11" r="2"></circle>
-      </svg>
-    </div>
-    <h3>Affiliate &amp; Blog Promotion</h3>
-    <p>Review-focused content structure, traffic funnels, visual creatives, and conversion-oriented digital promotion.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 6. Campaign Optimization & Analytics -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <line x1="18" y1="20" x2="18" y2="10"></line>
-        <line x1="12" y1="20" x2="12" y2="4"></line>
-        <line x1="6" y1="20" x2="6" y2="14"></line>
-      </svg>
-    </div>
-    <h3>Campaign Optimization</h3>
-    <p>Tracking engagement and traffic metrics to refine targeting and improve overall results.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-</div>
+    <section id="services">
+        <div class="section-header">
+            <span class="section-tag">— MY SERVICES —</span>
+            <h2>What I Do</h2>
+            <p>Practical digital marketing, search visibility, and data solutions tailored to your business goals.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <div class="icon-box">f</div>
+                <h3>Facebook Marketing & Ads</h3>
+                <p>Page growth, audience targeting, Meta Pixel setup, ad campaign management, and performance optimization.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">◎</div>
+                <h3>Website SEO</h3>
+                <p>Keyword research, on-page optimization, content structure, and organic search growth for blogs and websites.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">📌</div>
+                <h3>Pinterest Marketing</h3>
+                <p>Niche boards, keyword-rich pins, and consistent pinning workflows to drive organic traffic.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">📊</div>
+                <h3>Data Entry & Excel</h3>
+                <p>Clean spreadsheets, lead lists, data formatting, web research, and organized reporting.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">🔗</div>
+                <h3>Affiliate & Blog Promotion</h3>
+                <p>Review-focused content structure, traffic funnels, and conversion-oriented digital promotion.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">🚀</div>
+                <h3>Campaign Optimization</h3>
+                <p>Tracking engagement and traffic metrics to refine targeting and improve overall results.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+        </div>
+    </section>
 
     <section id="about" class="about">
         <div style="text-align: center;">
             <!-- দ্বিতীয় ছবির লিংক বা ফাইলের নাম এখানে দিন -->
-         <section id="about" class="about-section">
-  <div class="about-container">
-    <!-- উপরের ২ কলাম: বামে ছবি, ডানে টেক্সট ও বাটন -->
-    <div class="about-top-grid">
-      <div class="about-photo-box">
-        <img src="your-photo.jpg" alt="Julfiker Rahman Faruk" />
-        <div class="photo-tag">Julfiker Rahman Faruk</div>
-      </div>
-
-      <div class="about-info">
-        <div class="about-eyebrow">— ABOUT ME —</div>
-        <h2 class="about-name-heading">Julfiker Rahman Faruk</h2>
-
-        <p class="about-desc">
-          I am a Digital Marketer, SEO, Graphic Design and Data specialist with a passion for helping businesses and creators grow online. I specialize in Digital &amp; Facebook Marketing, Website &amp; Blog SEO, Pinterest Marketing, Data Entry &amp; Excel, Graphic Design &amp; Branding, and Affiliate &amp; Blog Promotion. My goal is to provide quality work, understand client requirements and help businesses improve their online presence.
-        </p>
-
-        <div class="about-actions">
-          <a href="#contact" class="btn-hire">Hire Me →</a>
-          <a href="#portfolio" class="btn-outline">View Portfolio</a>
+            <img src="Polished Executive Studio Portrait.png" alt="About Julfiker Rahman Faruk">
         </div>
-      </div>
-    </div>
-
-    <!-- নিচের ৩x২ স্কিল কার্ড গ্রিড (বামে ছোট আইকন, টাইটেল ও নিচে সাব-টাইটেল) -->
-    <div class="about-cards-grid">
-      <!-- 1. Digital & Facebook Marketing -->
-      <div class="about-feature-card">
-        <span class="feature-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-          </svg>
-        </span>
-        <div class="feature-text">
-          <div class="feature-title">Digital &amp; Facebook Marketing</div>
-          <div class="feature-sub">Build brand reach and targeted campaigns</div>
+        <div>
+            <span class="section-tag">— ABOUT ME —</span>
+            <h2>I'm Julfiker Rahman Faruk</h2>
+            <p>I am a Digital Marketer, SEO and Website Development specialist focused on helping brands grow online visibility, build clean web experiences and drive steady organic growth. Supported by strong skills in graphic design, branding and accurate data entry, I deliver reliable, detail-oriented results on time.</p>
+            <p>Whether you need SEO-friendly content, Pinterest and Facebook growth or clean Excel and lead data you can count on clear communication, consistent quality and reliable on-time delivery.</p>
+            <div class="skills-mini">
+                <div class="skill-item">✓ Digital & Facebook Marketing</div>
+                <div class="skill-item">✓ Website & Blog SEO</div>
+                <div class="skill-item">✓ Pinterest Boards & Pins</div>
+                <div class="skill-item">✓ Data Entry & Excel</div>
+            </div>
+            <a href="#contact" class="btn btn-primary">Contact Me →</a>
         </div>
-      </div>
-
-      <!-- 2. Website & Blog SEO -->
-      <div class="about-feature-card">
-        <span class="feature-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-          </svg>
-        </span>
-        <div class="feature-text">
-          <div class="feature-title">Website &amp; Blog SEO</div>
-          <div class="feature-sub">Improve organic search visibility</div>
-        </div>
-      </div>
-
-      <!-- 3. Pinterest Boards & Pins -->
-      <div class="about-feature-card">
-        <span class="feature-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="9"></circle>
-            <path d="M9.5 19.5 11.5 11"></path>
-            <path d="M9.5 10.5a3.5 3.5 0 1 1 6.5 2c0 2-1.5 3.5-3.5 3.5-.8 0-1.5-.3-1.8-.8"></path>
-          </svg>
-        </span>
-        <div class="feature-text">
-          <div class="feature-title">Pinterest Boards &amp; Pins</div>
-          <div class="feature-sub">Drive steady visual discovery and traffic</div>
-        </div>
-      </div>
-
-      <!-- 4. Data Entry & Excel -->
-      <div class="about-feature-card">
-        <span class="feature-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-            <line x1="3" y1="9" x2="21" y2="9"></line>
-            <line x1="3" y1="15" x2="21" y2="15"></line>
-            <line x1="9" y1="3" x2="9" y2="21"></line>
-            <line x1="15" y1="3" x2="15" y2="21"></line>
-          </svg>
-        </span>
-        <div class="feature-text">
-          <div class="feature-title">Data Entry &amp; Excel</div>
-          <div class="feature-sub">Clean sheets, leads and organized data</div>
-        </div>
-      </div>
-
-      <!-- 5. Graphic Design & Branding -->
-      <div class="about-feature-card">
-        <span class="feature-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
-            <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
-            <circle cx="11" cy="11" r="2"></circle>
-          </svg>
-        </span>
-        <div class="feature-text">
-          <div class="feature-title">Graphic Design &amp; Branding</div>
-          <div class="feature-sub">Visual creatives and consistent identity</div>
-        </div>
-      </div>
-
-      <!-- 6. Affiliate & Blog Promotion -->
-      <div class="about-feature-card">
-        <span class="feature-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-          </svg>
-        </span>
-        <div class="feature-text">
-          <div class="feature-title">Affiliate &amp; Blog Promotion</div>
-          <div class="feature-sub">Structured reviews and traffic growth</div>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-      <a href="#contact" class="about-btn">Contact Me →</a>
-    </div>
-  </div>
-</section>
+    </section>
 
     <section id="portfolio">
         <div class="section-header">
