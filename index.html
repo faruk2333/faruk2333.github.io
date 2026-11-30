@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Md Julfiker Rahman Faruk | Digital Marketer & SEO Specialist</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0b1f3a;
+            --bg-darker: #071528;
+            --bg-light: #f8fafc;
+            --primary: #1d8cf8;
+            --primary-hover: #0d74d9;
+            --text-dark: #0f172a;
+            --text-muted: #64748b;
+            --white: #ffffff;
+            --card-bg: #ffffff;
+            --border-color: #e2e8f0;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: var(--text-dark);
+            background-color: var(--bg-light);
+            line-height: 1.6;
+        }
+
+        header {
+            background: var(--white);
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo-area {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text-dark);
+        }
+
+        .logo-badge {
+            background: var(--primary);
+            color: var(--white);
+            font-weight: 800;
+            padding: 10px 12px;
+            border-radius: 10px;
+            font-size: 18px;
+        }
+
+        .logo-text h4 {
+            font-size: 15px;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        .logo-text span {
+            font-size: 12px;
+            color: var(--primary);
+            font-weight: 600;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 28px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 500;
+            font-size: 15px;
+            transition: color 0.3s;
+        }
+
+        nav ul li a:hover {
+            color: var(--primary);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 24px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 15px;
+            text-decoration: none;
+            transition: all 0.3s;
+            cursor: pointer;
+        }
+
+        .btn-primary {
+            background: var(--primary);
+            color: var(--white);
+            border: 2px solid var(--primary);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-hover);
+            border-color: var(--primary-hover);
+        }
+
+        .btn-outline {
+            background: transparent;
+            color: var(--white);
+            border: 2px solid rgba(255,255,255,0.25);
+        }
+
+        .btn-outline:hover {
+            background: rgba(255,255,255,0.1);
+            border-color: var(--white);
+        }
+
+        .hero {
+            background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-darker) 100%);
+            color: var(--white);
+            padding: 80px 5%;
+            display: grid;
+            grid-template-columns: 1.2fr 0.8fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(29, 140, 248, 0.15);
+            color: #60a5fa;
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            border: 1px solid rgba(29, 140, 248, 0.3);
+        }
+
+        .badge::before {
+            content: "";
+            width: 8px;
+            height: 8px;
+            background: #22c55e;
+            border-radius: 50%;
+        }
+
+        .hero h1 {
+            font-size: 46px;
+            font-weight: 800;
+            line-height: 1.15;
+            margin-bottom: 16px;
+        }
+
+        .hero h1 span {
+            color: #38bdf8;
+            display: block;
+        }
+
+        .hero-subtitle {
+            font-size: 16px;
+            color: #94a3b8;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+
+        .hero p {
+            color: #cbd5e1;
+            font-size: 16px;
+            max-width: 560px;
+            margin-bottom: 30px;
+        }
+
+        .hero-buttons {
+            display: flex;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .hero-features {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            max-width: 460px;
+            font-size: 14px;
+            color: #e2e8f0;
+        }
+
+        .hero-features div {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .hero-image {
+            text-align: center;
+        }
+
+        .hero-image img {
+            width: 100%;
+            max-width: 380px;
+            border-radius: 20px;
+            border: 4px solid rgba(255,255,255,0.1);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        section {
+            padding: 80px 5%;
+        }
+
+        .section-header {
+            text-align: center;
+            max-width: 650px;
+            margin: 0 auto 50px;
+        }
+
+        .section-tag {
+            color: var(--primary);
+            font-weight: 700;
+            font-size: 13px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            margin-bottom: 10px;
+            display: block;
+        }
+
+        .section-header h2 {
+            font-size: 36px;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .section-header p {
+            color: var(--text-muted);
+            font-size: 16px;
+        }
+
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 25px rgba(0,0,0,0.06);
+        }
+
+        .icon-box {
+            width: 48px;
+            height: 48px;
+            background: rgba(29, 140, 248, 0.1);
+            color: var(--primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            font-weight: 700;
+            margin-bottom: 20px;
+        }
+
+        .card h3 {
+            font-size: 20px;
+            margin-bottom: 10px;
+        }
+
+        .card p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-bottom: 18px;
+        }
+
+        .card a {
+            color: var(--primary);
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .about {
+            background: var(--white);
+            display: grid;
+            grid-template-columns: 0.8fr 1.2fr;
+            gap: 50px;
+            align-items: center;
+        }
+
+        .about img {
+            width: 100%;
+            max-width: 350px;
+            border-radius: 16px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        .about h2 {
+            font-size: 34px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            color: var(--text-muted);
+            margin-bottom: 20px;
+        }
+
+        .skills-mini {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            margin: 25px 0;
+        }
+
+        .skill-item {
+            background: var(--bg-light);
+            padding: 12px 15px;
+            border-radius: 10px;
+            font-weight: 600;
+            font-size: 14px;
+        }
+
+        .cta-banner {
+            background: linear-gradient(135deg, var(--bg-dark), #123463);
+            color: var(--white);
+            text-align: center;
+            padding: 70px 5%;
+        }
+
+        .cta-banner h2 {
+            font-size: 34px;
+            margin-bottom: 12px;
+        }
+
+        .cta-banner p {
+            color: #cbd5e1;
+            margin-bottom: 28px;
+        }
+
+        .contact-buttons {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        footer {
+            background: var(--bg-darker);
+            color: #94a3b8;
+            text-align: center;
+            padding: 25px 5%;
+            font-size: 14px;
+            border-top: 1px solid rgba(255,255,255,0.08);
+        }
+
+        @media (max-width: 850px) {
+            .hero, .about {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+            .hero p, .hero-features {
+                margin-left: auto;
+                margin-right: auto;
+            }
+            .hero-buttons {
+                justify-content: center;
+            }
+            nav ul {
+                display: none;
+            }
+            .hero h1 {
+                font-size: 34px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#home" class="logo-area">
+            <div class="logo-badge">JF</div>
+            <div class="logo-text">
+                <h4>Md Julfiker Rahman Faruk</h4>
+                <span>Digital Marketing | SEO | Data Entry</span>
+            </div>
+        </a>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+        <a href="#contact" class="btn btn-primary">Hire Me →</a>
+    </header>
+
+    <section id="home" class="hero">
+        <div>
+            <div class="badge">Freelance Digital Marketer & SEO Specialist</div>
+            <h1>Md Julfiker Rahman <span>Faruk</span></h1>
+            <div class="hero-subtitle">Digital Marketing | Website SEO | Pinterest Marketing | Data Entry & Excel</div>
+            <p>I help businesses and creators grow online with targeted ad campaigns, organic SEO optimization, Pinterest growth strategies, and accurate data management.</p>
+            <div class="hero-buttons">
+                <a href="#contact" class="btn btn-primary">Hire Me →</a>
+                <a href="#portfolio" class="btn btn-outline">View Portfolio ↓</a>
+            </div>
+            <div class="hero-features">
+                <div>◎ Business Growth</div>
+                <div>♧ Targeted Reach</div>
+                <div>⬡ Accurate Data & SEO</div>
+                <div>◷ On-Time Delivery</div>
+            </div>
+        </div>
+        <div class="hero-image">
+            <!-- আপনার নিজের ছবি আপলোড করলে নিচের লিংক বদলে যেমন: src="profile.jpg" দিন -->
+            <img src="https://via.placeholder.com/380x420/1e293b/ffffff?text=Faruk+Portfolio" alt="Md Julfiker Rahman Faruk">
+        </div>
+    </section>
+
+    <section id="services">
+        <div class="section-header">
+            <span class="section-tag">— MY SERVICES —</span>
+            <h2>What I Do</h2>
+            <p>Practical digital marketing, search visibility, and data solutions tailored to your business goals.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <div class="icon-box">f</div>
+                <h3>Facebook Marketing & Ads</h3>
+                <p>Page growth, audience targeting, Meta Pixel setup, ad campaign management, and performance optimization.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">◎</div>
+                <h3>Website SEO</h3>
+                <p>Keyword research, on-page optimization, content structure, and organic search growth for blogs and websites.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">📌</div>
+                <h3>Pinterest Marketing</h3>
+                <p>Niche boards, keyword-rich pins, and consistent pinning workflows to drive organic traffic.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">📊</div>
+                <h3>Data Entry & Excel</h3>
+                <p>Clean spreadsheets, lead lists, data formatting, web research, and organized reporting.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">🔗</div>
+                <h3>Affiliate & Blog Promotion</h3>
+                <p>Review-focused content structure, traffic funnels, and conversion-oriented digital promotion.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+            <div class="card">
+                <div class="icon-box">🚀</div>
+                <h3>Campaign Optimization</h3>
+                <p>Tracking engagement and traffic metrics to refine targeting and improve overall results.</p>
+                <a href="#contact">Get Started →</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="about">
+        <div style="text-align: center;">
+            <!-- দ্বিতীয় ছবির লিংক বা ফাইলের নাম এখানে দিন -->
+            <img src="https://via.placeholder.com/350x380/1e293b/ffffff?text=About+Faruk" alt="About Md Julfiker Rahman Faruk">
+        </div>
+        <div>
+            <span class="section-tag">— ABOUT ME —</span>
+            <h2>I'm Md Julfiker Rahman Faruk</h2>
+            <p>I am a Digital Marketer, SEO, and Data Entry specialist focused on helping brands build visibility, organize data accurately, and generate steady online growth.</p>
+            <p>Whether you need SEO-friendly content, Pinterest and Facebook growth, or clean Excel and lead data, I prioritize clarity, reliability, and timely delivery.</p>
+            <div class="skills-mini">
+                <div class="skill-item">✓ Digital & Facebook Marketing</div>
+                <div class="skill-item">✓ Website & Blog SEO</div>
+                <div class="skill-item">✓ Pinterest Boards & Pins</div>
+                <div class="skill-item">✓ Data Entry & Excel</div>
+            </div>
+            <a href="#contact" class="btn btn-primary">Contact Me →</a>
+        </div>
+    </section>
+
+    <section id="portfolio">
+        <div class="section-header">
+            <span class="section-tag">— MY WORK PORTFOLIO —</span>
+            <h2>Core Focus Areas</h2>
+            <p>Key workflows and digital assets I build and manage for growth and organization.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <div class="icon-box">🎯</div>
+                <h3>Audience & Niche Strategy</h3>
+                <p>Structured niche targeting across health, home decor, software reviews, and business services.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">📈</div>
+                <h3>SEO & Content Optimization</h3>
+                <p>Search-friendly metadata, clean headings, and organic traffic growth for content sites.</p>
+            </div>
+            <div class="card">
+                <div class="icon-box">💼</div>
+                <h3>Structured Data & Leads</h3>
+                <p>Well-organized spreadsheets, verified contact/lead lists, and accurate record management.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="cta-banner">
+        <h2>Let's Work Together</h2>
+        <p>Have a project or freelance task? Reach out directly via WhatsApp or Email.</p>
+        <div class="contact-buttons">
+            <a href="https://wa.me/8801726252333" target="_blank" class="btn btn-primary">WhatsApp Me →</a>
+            <a href="mailto:farukhossain3462@gmail.com" class="btn btn-outline">Email Me ✉</a>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Md Julfiker Rahman Faruk. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
