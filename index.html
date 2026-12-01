@@ -1,1460 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Julfiker Rahman Faruk | Digital Marketer & SEO Specialist</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <style>
-        :root {
-            --bg-dark: #0b1f3a;
-            --bg-darker: #071528;
-            --bg-light: #f8fafc;
-            --primary: #1d8cf8;
-            --primary-hover: #0d74d9;
-            --text-dark: #0f172a;
-            --text-muted: #64748b;
-            --white: #ffffff;
-            --card-bg: #ffffff;
-            --border-color: #e2e8f0;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Inter', sans-serif;
-            scroll-behavior: smooth;
-        }
-
-        body {
-            color: var(--text-dark);
-            background-color: var(--bg-light);
-            line-height: 1.6;
-        }
-
-        header {
-            background: var(--white);
-            padding: 15px 5%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            box-shadow: 0 2px 10px rgba(0,0,0,0.05);
-        }
-
-        .logo-area {
-            display: flex;
-            align-items: center;
-            gap: 12px;
-            text-decoration: none;
-            color: var(--text-dark);
-        }
-
-        .logo-badge {
-            background: var(--primary);
-            color: var(--white);
-            font-weight: 800;
-            padding: 10px 12px;
-            border-radius: 10px;
-            font-size: 18px;
-        }
-
-        .logo-text h4 {
-            font-size: 15px;
-            font-weight: 700;
-            line-height: 1.2;
-        }
-
-        .logo-text span {
-            font-size: 12px;
-            color: var(--primary);
-            font-weight: 600;
-        }
-.brand-box {
-  display: inline-flex;
-  align-items: center;
-  gap: 12px;
-  text-decoration: none;
-  line-height: 1.2;
-}
-
-.brand-monogram {
-  width: 46px;
-  height: 46px;
-  border-radius: 12px; /* স্ক্রিনশটের মতো রাউন্ডেড স্কয়ার শেপ */
-  background-color: #1d70f5; /* উজ্জ্বল নীল বক্স */
-  color: #ffffff;
-  font-size: 16px;
-  font-weight: 800;
-  letter-spacing: 0.5px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.brand-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 2px;
-}
-
-.brand-role {
-  font-size: 15px;
-  font-weight: 700;
-  color: #0b192c; /* ডার্ক নেভি/চারকোল টাইটেল */
-}
-
-.brand-name {
-  font-size: 15px;
-  font-weight: 700;
-  color: #2563eb; /* স্ক্রিনশটের মতো নীল নাম */
-}
-
-.brand-sub {
-  font-size: 11.5px;
-  font-weight: 500;
-  color: #64748b; /* সফট গ্রে সাব-টাইটেল */
-  white-space: nowrap;
-}
-        nav ul {
-            display: flex;
-            list-style: none;
-            gap: 28px;
-        }
-
-        nav ul li a {
-            text-decoration: none;
-            color: var(--text-dark);
-            font-weight: 500;
-            font-size: 15px;
-            transition: color 0.3s;
-        }
-
-        nav ul li a:hover {
-            color: var(--primary);
-        }
-
-        .btn {
-            display: inline-block;
-            padding: 12px 24px;
-            border-radius: 8px;
-            font-weight: 600;
-            font-size: 15px;
-            text-decoration: none;
-            transition: all 0.3s;
-            cursor: pointer;
-        }
-
-        .btn-primary {
-            background: var(--primary);
-            color: var(--white);
-            border: 2px solid var(--primary);
-        }
-
-        .btn-primary:hover {
-            background: var(--primary-hover);
-            border-color: var(--primary-hover);
-        }
-
-        .btn-outline {
-            background: transparent;
-            color: var(--white);
-            border: 2px solid rgba(255,255,255,0.25);
-        }
-
-        .btn-outline:hover {
-            background: rgba(255,255,255,0.1);
-            border-color: var(--white);
-        }
-
-        .hero {
-            background: linear-gradient(135deg, var(--bg-dark) 0%, var(--bg-darker) 100%);
-            color: var(--white);
-            padding: 80px 5%;
-            display: grid;
-            grid-template-columns: 1.2fr 0.8fr;
-            gap: 50px;
-            align-items: center;
-        }
-
-.hero-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 16px;
-  margin-bottom: 14px;
-  font-size: 13px;
-  font-weight: 600;
-  line-height: 1.2;
-  color: #60a5fa;
-  background-color: rgba(15, 45, 85, 0.75);
-  border: 1px solid rgba(59, 130, 246, 0.35);
-  border-radius: 999px;
-}
-
-.badge-dot {
-  width: 8px;
-  height: 8px;
-  border-radius: 50%;
-  background-color: #22c55e;
-  flex-shrink: 0;
-}
-
-        .badge::before {
-            content: "";
-            width: 8px;
-            height: 8px;
-            background: #22c55e;
-            border-radius: 50%;
-        }
-
-        .hero h1 {
-            font-size: 46px;
-            font-weight: 800;
-            line-height: 1.15;
-            margin-bottom: 16px;
-        }
-
-        .hero h1 span {
-            color: #60a5fa
-            display: block;
-        }
-
-        .hero-subtitle {
-            font-size: 16px;
-            color: #38bdf8;
-            font-weight: 600;
-            margin-bottom: 18px;
-        }
-
-        .hero p {
-            color: #cbd5e1;
-            font-size: 16px;
-            max-width: 560px;
-            margin-bottom: 30px;
-        }
-
-        .hero-buttons {
-            display: flex;
-            gap: 15px;
-            margin-bottom: 40px;
-            flex-wrap: wrap;
-        }
-
-        .hero-features {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
-            max-width: 460px;
-            font-size: 14px;
-            color: #e2e8f0;
-        }
-
-        .hero-features div {
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .hero-image {
-            text-align: center;
-        }
-
-        .hero-image img {
-            width: 100%;
-            max-width: 380px;
-            border-radius: 20px;
-            border: 4px solid rgba(255,255,255,0.1);
-            box-shadow: 0 20px 40px rgba(0,0,0,0.4);
-        }
-
-        section {
-            padding: 80px 5%;
-        }
-
-        .section-header {
-            text-align: center;
-            max-width: 650px;
-            margin: 0 auto 50px;
-        }
-
-        .section-tag {
-            color: var(--primary);
-            font-weight: 700;
-            font-size: 13px;
-            letter-spacing: 1.5px;
-            text-transform: uppercase;
-            margin-bottom: 10px;
-            display: block;
-        }
-
-        .section-header h2 {
-            font-size: 36px;
-            font-weight: 800;
-            margin-bottom: 12px;
-        }
-
-        .section-header p {
-            color: var(--text-muted);
-            font-size: 16px;
-        }
-
-        .grid-3 {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 25px;
-        }
-
-        .card {
-            background: var(--card-bg);
-            padding: 30px;
-            border-radius: 16px;
-            border: 1px solid var(--border-color);
-            transition: transform 0.3s, box-shadow 0.3s;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 12px 25px rgba(0,0,0,0.06);
-        }
-
-       .icon-box {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background-color: rgba(29, 112, 245, 0.12);
-  border: 1px solid rgba(29, 112, 245, 0.25);
-  color: #1d70f5;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-bottom: 16px;
-}
-
-.service-icon {
-  width: 22px;
-  height: 22px;
-  display: block;
-}
-
-        .card h3 {
-            font-size: 20px;
-            margin-bottom: 10px;
-        }
-
-        .card p {
-            color: var(--text-muted);
-            font-size: 14px;
-            margin-bottom: 18px;
-        }
-
-        .card a {
-            color: var(--primary);
-            text-decoration: none;
-            font-weight: 600;
-            font-size: 14px;
-        }
-
-        .about {
-            background: var(--white);
-            display: grid;
-            grid-template-columns: 0.8fr 1.2fr;
-            gap: 50px;
-            align-items: center;
-        }
-
-        .about img {
-            width: 100%;
-            max-width: 350px;
-            border-radius: 16px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
-        }
-
-        .about h2 {
-            font-size: 34px;
-            margin-bottom: 15px;
-        }
-
-        .about p {
-            color: var(--text-muted);
-            margin-bottom: 20px;
-        }
-
-        .skills-mini {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 15px;
-            margin: 25px 0;
-        }
-
-        .skill-item {
-            background: var(--bg-light);
-            padding: 12px 15px;
-            border-radius: 10px;
-            font-weight: 600;
-            font-size: 14px;
-        }
-
-        .cta-banner {
-            background: linear-gradient(135deg, var(--bg-dark), #123463);
-            color: var(--white);
-            text-align: center;
-            padding: 70px 5%;
-        }
-
-        .cta-banner h2 {
-            font-size: 34px;
-            margin-bottom: 12px;
-        }
-
-        .cta-banner p {
-            color: #cbd5e1;
-            margin-bottom: 28px;
-        }
-
-        .contact-buttons {
-            display: flex;
-            justify-content: center;
-            gap: 15px;
-            flex-wrap: wrap;
-        }
-
-        footer {
-            background: var(--bg-darker);
-            color: #94a3b8;
-            text-align: center;
-            padding: 25px 5%;
-            font-size: 14px;
-            border-top: 1px solid rgba(255,255,255,0.08);
-        }
-.hero-title {
-  margin: 0 0 18px 0;
-  line-height: 1.08;
-  letter-spacing: -0.02em;
-}
-
-.hero-role {
-  display: block;
-  font-size: clamp(34px, 4.8vw, 60px);
-  font-weight: 800;
-  color: #ffffff; /* সাদা রঙে CPA Marketer */
-}
-
-.hero-name {
-  display: block;
-  font-size: clamp(32px, 4.5vw, 56px);
-  font-weight: 800;
-  color: #5b9cf8; /* উজ্জ্বল নীল রঙে Julfiker Rahman Faruk */
-  margin-top: 6px;
-}
- .about-heading {
-  margin: 0 0 18px 0;
-  font-size: clamp(28px, 3.6vw, 42px);
-  font-weight: 800;
-  line-height: 1.15;
-}
-
-.about-prefix {
-  color: #0f172a; /* ডার্ক/কালো */
-}
-
-.about-name-blue {
-  color: #2563eb; /* উজ্জ্বল নীল */
-}  
-  .core-focus-grid {
-  display: grid !important;
-  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
-  gap: 24px !important;
-  align-items: stretch;
-  margin-top: 24px;
-}
-
-.core-focus-card {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 16px;
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  text-align: left;
-}
-
-.core-focus-cta {
-  background: #f8fbff;
-  border-color: #bfdbfe;
-}
-
-.core-focus-icon {
-  font-size: 24px;
-  line-height: 1;
-  margin-bottom: 16px;
-}
-
-.core-focus-card h3 {
-  margin: 0 0 10px 0;
-  font-size: 20px;
-  font-weight: 700;
-  color: #0f172a;
-}
-
-.core-focus-card p {
-  margin: 0;
-  font-size: 15px;
-  line-height: 1.6;
-  color: #64748b;
-}
-
-.core-focus-btn {
-  display: inline-flex;
-  align-items: center;
-  margin-top: auto;
-  padding-top: 16px;
-  padding: 10px 18px;
-  border-radius: 10px;
-  background: #ffffff;
-  border: 1px solid #dbeafe;
-  color: #2563eb;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  margin-top: 18px;
-}
-
-@media (max-width: 900px) {
-  .core-focus-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-  }
-}
-
-@media (max-width: 600px) {
-  .core-focus-grid {
-    grid-template-columns: 1fr !important;
-  }
-}      
-        @media (max-width: 850px) {
-            .hero, .about {
-                grid-template-columns: 1fr;
-                text-align: center;
-            }
-            .hero p, .hero-features {
-                margin-left: auto;
-                margin-right: auto;
-            }
-            .hero-buttons {
-                justify-content: center;
-            }
-            nav ul {
-                display: none;
-            }
-            .hero h1 {
-                font-size: 26px;
-            }
-        }
-        .focus-grid-6 {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 24px;
-}
-
-.focus-card {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 16px;
-  padding: 28px;
-  display: flex;
-  flex-direction: column;
-}
-
-.focus-card h3 {
-  margin: 0 0 10px 0;
-  font-size: 20px;
-  font-weight: 700;
-  color: #0f172a;
-  line-height: 1.3;
-}
-
-.focus-card p {
-  margin: 0;
-  font-size: 15px;
-  line-height: 1.6;
-  color: #64748b;
-}
-
-.focus-cta-card {
-  border-color: #bfdbfe;
-  background: #f8fbff;
-}
-
-.focus-emoji {
-  width: 44px;
-  height: 44px;
-  border-radius: 10px;
-  background: #eff6ff;
-  font-size: 22px;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  line-height: 1;
-  margin-bottom: 18px;
-}
-
-.focus-cta-btn {
-  display: inline-flex;
-  align-items: center;
-  align-self: flex-start;
-  margin-top: auto;
-  padding-top: 10px;
-  padding: 10px 18px;
-  border: 1px solid #dbeafe;
-  border-radius: 10px;
-  background: #ffffff;
-  color: #2563eb;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  margin-top: 16px;
-}
-
-@media (max-width: 960px) {
-  .focus-grid-6 {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (max-width: 640px) {
-  .focus-grid-6 {
-    grid-template-columns: 1fr;
-  }
-}
-  .jf-cta-wrapper {
-  max-width: 1140px;
-  margin: 0 auto 48px;
-  padding: 0 5%;
-  display: flex;
-  flex-direction: column;
-  gap: 24px;
-}
-
-.jf-ready-banner {
-  background: linear-gradient(135deg, #1d8cf8 0%, #2563eb 100%);
-  color: #ffffff;
-  border-radius: 20px;
-  padding: 36px 40px;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 24px;
-  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.18);
-}
-
-.jf-ready-text h2 {
-  font-size: clamp(24px, 3vw, 32px);
-  font-weight: 800;
-  margin-bottom: 8px;
-  line-height: 1.2;
-}
-
-.jf-ready-text p {
-  color: rgba(255, 255, 255, 0.9);
-  font-size: 15px;
-  margin: 0;
-}
-
-.jf-ready-btn {
-  display: inline-flex;
-  align-items: center;
-  white-space: nowrap;
-  background: #ffffff;
-  color: #1d4ed8;
-  font-weight: 700;
-  font-size: 15px;
-  padding: 13px 22px;
-  border-radius: 10px;
-  text-decoration: none;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
-}
-
-.jf-ready-btn:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
-}
-
-.jf-together-section {
-  background: #ffffff;
-  border: 1px solid #e2e8f0;
-  border-radius: 20px;
-  padding: 28px 36px;
-}
-
-.jf-together-inner {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 20px;
-  flex-wrap: wrap;
-}
-
-.jf-together-left {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.jf-send-badge {
-  width: 48px;
-  height: 48px;
-  border-radius: 14px;
-  background: #eff6ff;
-  color: #2563eb;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.jf-send-badge svg {
-  width: 22px;
-  height: 22px;
-}
-
-.jf-together-left h3 {
-  font-size: 20px;
-  font-weight: 700;
-  color: #0f172a;
-  margin-bottom: 4px;
-}
-
-.jf-together-left p {
-  font-size: 14px;
-  color: #64748b;
-  margin: 0;
-}
-
-.jf-together-btns {
-  display: flex;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.jf-btn-wa {
-  display: inline-flex;
-  align-items: center;
-  background: #16a34a;
-  color: #ffffff;
-  font-weight: 600;
-  font-size: 14px;
-  padding: 11px 18px;
-  border-radius: 10px;
-  text-decoration: none;
-}
-
-.jf-btn-mail {
-  display: inline-flex;
-  align-items: center;
-  background: #f1f5f9;
-  color: #0f172a;
-  font-weight: 600;
-  font-size: 14px;
-  padding: 11px 18px;
-  border-radius: 10px;
-  text-decoration: none;
-  border: 1px solid #e2e8f0;
-}
-
-@media (max-width: 820px) {
-  .jf-ready-banner {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 28px 24px;
-  }
-
-  .jf-together-section {
-    padding: 24px 20px;
-  }
-} 
-  /* Let's Work Together বার */
-.jf-work-together {
-  background-color: #eef3f9;
-  padding: 28px 20px;
-}
-
-.jf-work-container {
-  max-width: 1120px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.jf-work-left {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.jf-work-icon {
-  width: 48px;
-  height: 48px;
-  border-radius: 12px;
-  background-color: #1d70f5;
-  color: #ffffff;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.jf-work-icon svg {
-  width: 20px;
-  height: 20px;
-}
-
-.jf-work-left h2 {
-  margin: 0 0 4px 0;
-  font-size: 22px;
-  font-weight: 800;
-  color: #0f172a;
-  line-height: 1.2;
-}
-
-.jf-work-left p {
-  margin: 0;
-  font-size: 14px;
-  color: #64748b;
-  line-height: 1.4;
-}
-
-.jf-work-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.jf-wa-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px 22px;
-  border-radius: 10px;
-  background-color: #1d70f5;
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.jf-mail-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 12px 20px;
-  border-radius: 10px;
-  background-color: #ffffff;
-  color: #1d70f5;
-  border: 1px solid #cbd5e1;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.jf-mail-icon svg {
-  width: 15px;
-  height: 15px;
-  display: block;
-}
-
-/* ডার্ক ফুটার */
-.jf-site-footer {
-  background-color: #0f2342;
-  color: #cbd5e1;
-  padding: 18px 20px;
-}
-
-.jf-footer-inner {
-  max-width: 1120px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-}
-
-.jf-copyright {
-  font-size: 13px;
-  color: #cbd5e1;
-}
-
-.jf-footer-socials {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-}
-
-.jf-social-sq {
-  width: 34px;
-  height: 34px;
-  border-radius: 8px;
-  background-color: rgba(255, 255, 255, 0.08);
-  border: 1px solid rgba(255, 255, 255, 0.14);
-  color: #ffffff;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  text-decoration: none;
-}
-
-.jf-social-sq svg {
-  width: 15px;
-  height: 15px;
-  display: block;
-}
-
-@media (max-width: 820px) {
-  .jf-work-container,
-  .jf-footer-inner {
-    flex-direction: column;
-    align-items: flex-start;
-  }
-}  
-   .jf-wide-stack {
-  width: 100%;
-  max-width: 1200px;
-  margin: 28px auto;
-  padding: 0 20px;
-  box-sizing: border-box;
-  display: flex;
-  flex-direction: column;
-  gap: 20px;
-}
-
-/* ১. ওপরের ওয়াইড নীল ব্যানার */
-.jf-wide-banner {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 36px 40px;
-  border-radius: 18px;
-  background: linear-gradient(90deg, #1d6ef2 0%, #0956d0 100%);
-  box-shadow: 0 14px 28px rgba(13, 86, 208, 0.16);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.jf-wide-banner-text h2 {
-  margin: 0 0 8px 0;
-  font-size: clamp(24px, 3vw, 34px);
-  font-weight: 800;
-  line-height: 1.2;
-  color: #ffffff;
-}
-
-.jf-wide-banner-text p {
-  margin: 0;
-  font-size: 15px;
-  line-height: 1.5;
-  color: rgba(255, 255, 255, 0.92);
-}
-
-.jf-wide-fb-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 13px 22px;
-  border-radius: 10px;
-  background-color: #ffffff;
-  color: #1d6ef2;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
-  flex-shrink: 0;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-}
-
-/* ২. নিচের ওয়াইড Let's Work Together কার্ড */
-.jf-wide-together-card {
-  width: 100%;
-  box-sizing: border-box;
-  padding: 26px 32px;
-  border-radius: 18px;
-  background-color: #ffffff;
-  border: 1px solid #e2e8f0;
-  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 24px;
-}
-
-.jf-wide-together-left {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-}
-
-.jf-wide-plane-icon {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
-  background-color: #eff6ff;
-  color: #1d70f5;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  flex-shrink: 0;
-}
-
-.jf-wide-plane-icon svg {
-  width: 18px !important;
-  height: 18px !important;
-  max-width: 18px !important;
-  max-height: 18px !important;
-  display: block;
-}
-
-.jf-wide-together-left h3 {
-  margin: 0 0 4px 0;
-  font-size: 20px;
-  font-weight: 800;
-  line-height: 1.25;
-  color: #0f172a;
-}
-
-.jf-wide-together-left p {
-  margin: 0;
-  font-size: 14px;
-  line-height: 1.45;
-  color: #64748b;
-}
-
-.jf-wide-together-actions {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
-.jf-wide-wa-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 11px 20px;
-  border-radius: 10px;
-  background-color: #16a34a;
-  color: #ffffff;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.jf-wide-mail-btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 11px 18px;
-  border-radius: 10px;
-  background-color: #f1f5f9;
-  color: #0f172a;
-  border: 1px solid #e2e8f0;
-  font-size: 14px;
-  font-weight: 700;
-  text-decoration: none;
-  white-space: nowrap;
-}
-
-.jf-wide-mail-btn svg {
-  width: 15px !important;
-  height: 15px !important;
-  max-width: 15px !important;
-  max-height: 15px !important;
-  display: block;
-}
-
-@media (max-width: 860px) {
-  .jf-wide-banner,
-  .jf-wide-together-card {
-    flex-direction: column;
-    align-items: flex-start;
-    padding: 24px 20px;
-  }
-}     
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Julfiker Rahman Faruk | Digital Marketer &amp; SEO Specialist</title>
+<meta name="description" content="Julfiker Rahman Faruk – CPA marketer and SEO specialist offering Facebook marketing, website SEO, Pinterest marketing, graphic design and data entry.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#10302b;--paper:#f2f5f1;--card:#fff;--line:#d5ddd6;--mute:#51655f;--hot:#e0452e;--hot-d:#b8321e;--mint:#dcebe0;
+--r:14px;scroll-behavior:smooth}
+*{box-sizing:border-box;margin:0}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.65;font-size:17px}
+h1,h2,h3{font-family:'Bricolage Grotesque','DM Sans',sans-serif;line-height:1.12;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+section{padding:88px 0;scroll-margin-top:60px}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;font-weight:700;text-decoration:none;background:var(--hot);color:#fff;border:2px solid var(--hot);transition:background .2s}
+.btn:hover{background:var(--hot-d);border-color:var(--hot-d)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:var(--paper)}
+header{position:sticky;top:0;z-index:5;background:rgba(242,245,241,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.logo{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;text-decoration:none;font-size:1.1rem}
+.logo span{color:var(--hot)}
+.nav ul{display:flex;gap:26px;list-style:none;padding:0}
+.nav ul a{text-decoration:none;font-weight:500;color:var(--mute)}
+.nav ul a:hover{color:var(--ink)}
+.nav .btn{padding:8px 18px;font-size:.95rem}
+/* hero */
+.hero{padding:72px 0 80px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.hero h1{font-size:clamp(2.4rem,5.4vw,4.2rem);font-weight:800}
+.hero .role{margin:18px 0 10px;font-weight:700;color:var(--hot-d)}
+.hero p.lead{color:var(--mute);max-width:52ch;margin-bottom:28px}
+.hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+.serp{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;box-shadow:0 18px 40px -22px rgba(16,48,43,.35)}
+.bar{display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:999px;padding:10px 16px;font-size:.95rem}
+.bar b{font-weight:500}
+.caret{display:inline-block;width:2px;height:1.1em;background:var(--hot);vertical-align:-2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.res{display:flex;gap:14px;padding:16px 4px;border-bottom:1px solid var(--line)}
+.res:last-child{border:0;padding-bottom:0}
+.pos{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:.9rem;background:var(--mint)}
+.res.top .pos{background:var(--hot);color:#fff}
+.res h3{font-size:1rem;letter-spacing:0;color:#1a4fa0}
+.res small{display:block;color:var(--mute);font-size:.85rem;line-height:1.45}
+.res.dim{opacity:.55}
+.stats{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:44px;padding-top:24px;border-top:1px solid var(--line);color:var(--mute);font-weight:500}
+.stats span::before{content:"✓ ";color:var(--hot);font-weight:700}
+/* headings */
+.head{max-width:620px;margin-bottom:44px}
+.head h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:12px}
+.head p{color:var(--mute)}
+/* services */
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-size:1.2rem;margin-bottom:8px}
+.card p{color:var(--mute);font-size:.96rem}
+.card .ic{font-size:1.5rem;display:block;margin-bottom:14px}
+.card a.more{display:inline-block;margin-top:14px;font-weight:700;color:var(--hot-d);text-decoration:none}
+.card a.more:hover{text-decoration:underline}
+/* about */
+.about{background:var(--ink);color:#e8f0eb}
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.photo{aspect-ratio:4/5;border-radius:var(--r);background:#1d4a42 center/cover;overflow:hidden;display:grid;place-items:center;font:800 4rem 'Bricolage Grotesque';color:#4f8a7d}
+.photo img{width:100%;height:100%;object-fit:cover;display:block}
+.about h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:18px;color:#fff}
+.about p{margin-bottom:14px;color:#c4d6cc}
+.ticks{list-style:none;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 20px;margin:22px 0 28px}
+.ticks li::before{content:"✓ ";color:#ff8a74;font-weight:700}
+/* focus */
+.focus{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.focus .card{border-top:4px solid var(--hot)}
+/* contact */
+.contact{text-align:center}
+.contact .box{background:var(--mint);border-radius:24px;padding:64px 24px}
+.contact h2{font-size:clamp(1.9rem,3.6vw,2.7rem);margin-bottom:12px}
+.contact p{color:var(--mute);max-width:46ch;margin:0 auto 28px}
+.contact .cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+footer{padding:28px 0 40px;color:var(--mute);font-size:.92rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+footer a{margin-left:18px;font-weight:500}
+@media(max-width:900px){
+ .hero .wrap,.about .wrap{grid-template-columns:1fr}
+ .grid{grid-template-columns:1fr 1fr}.focus{grid-template-columns:1fr 1fr}
+ .photo{max-width:340px}
+}
+@media(max-width:620px){
+ section{padding:64px 0}.nav ul{display:none}
+ .grid,.focus,.ticks{grid-template-columns:1fr}
+ footer a{margin:0 18px 0 0}
+}
+@media(prefers-reduced-motion:reduce){.caret{animation:none}:root{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-<div class="focus-grid-6">
-  <div class="focus-card">
-    <div class="focus-emoji">🎯</div>
-    <h3>Audience &amp; Niche Strategy</h3>
-    <p>Structured niche targeting across health, home decor, software reviews, and business services.</p>
-  </div>
+<header><div class="wrap nav">
+ <a class="logo" href="#home">Faruk<span>.</span></a>
+ <ul><li><a href="#services">Services</a></li><li><a href="#about">About</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul>
+ <a class="btn" href="#contact">Hire me</a>
+</div></header>
 
-  <div class="focus-card">
-    <div class="focus-emoji">📈</div>
-    <h3>SEO &amp; Content Optimization</h3>
-    <p>Search-friendly metadata, clean headings, and organic traffic growth for content sites.</p>
-  </div>
+<main>
+<section class="hero" id="home"><div class="wrap">
+ <div>
+  <h1>Julfiker Rahman Faruk</h1>
+  <p class="role">CPA marketer · SEO specialist · Designer</p>
+  <p class="lead">I help businesses and creators grow online with targeted ad campaigns, organic SEO, Pinterest strategies, creative design and accurate data management.</p>
+  <div class="cta"><a class="btn" href="#contact">Hire me</a><a class="btn ghost" href="#portfolio">View my work</a></div>
+  <div class="stats"><span>Business growth</span><span>Targeted reach</span><span>Accurate data &amp; SEO</span><span>On-time delivery</span></div>
+ </div>
+ <div class="serp" aria-hidden="true">
+  <div class="bar">🔍 <b>best digital marketer for SEO</b><i class="caret"></i></div>
+  <div class="res top"><div class="pos">1</div><div><h3>Julfiker Rahman Faruk – Digital Marketer &amp; SEO</h3><small>Keyword research, on-page SEO, Facebook ads and Pinterest growth for blogs and businesses.</small></div></div>
+  <div class="res dim"><div class="pos">2</div><div><h3>Your next competitor</h3><small>Slower to load, no clear headings, missing metadata…</small></div></div>
+  <div class="res dim"><div class="pos">3</div><div><h3>Another result</h3><small>Unstructured content with no search strategy.</small></div></div>
+ </div>
+</div></section>
 
-  <div class="focus-card">
-    <div class="focus-emoji">💼</div>
-    <h3>Structured Data &amp; Leads</h3>
-    <p>Well-organized spreadsheets, verified contact/lead lists, and accurate record management.</p>
-  </div>
+<section id="services"><div class="wrap">
+ <div class="head"><h2>What I can do for your business</h2><p>Six services, each focused on real traffic, leads and clean results.</p></div>
+ <div class="grid">
+  <div class="card"><span class="ic">📣</span><h3>Facebook Marketing &amp; Ads</h3><p>Page growth, audience targeting, Meta Pixel setup, ad campaign management and performance optimization.</p><a class="more" href="#contact">Get started →</a></div>
+  <div class="card"><span class="ic">📈</span><h3>Website SEO</h3><p>Keyword research, on-page optimization, content structure and organic search growth for blogs and websites.</p><a class="more" href="#contact">Get started →</a></div>
+  <div class="card"><span class="ic">📌</span><h3>Pinterest Marketing</h3><p>Niche boards, keyword-rich pins and consistent pinning workflows that drive organic traffic.</p><a class="more" href="#contact">Get started →</a></div>
+  <div class="card"><span class="ic">📊</span><h3>Data Entry &amp; Excel</h3><p>Clean spreadsheets, lead lists, data formatting, web research and organized reporting.</p><a class="more" href="#contact">Get started →</a></div>
+  <div class="card"><span class="ic">🛒</span><h3>Affiliate &amp; Blog Promotion</h3><p>Review-focused content structure, traffic funnels, visual creatives and conversion-oriented promotion.</p><a class="more" href="#contact">Get started →</a></div>
+  <div class="card"><span class="ic">🎯</span><h3>Campaign Optimization</h3><p>Tracking engagement and traffic metrics to refine targeting and improve overall results.</p><a class="more" href="#contact">Get started →</a></div>
+ </div>
+</div></section>
 
-  <div class="focus-card">
-    <div class="focus-emoji">📌</div>
-    <h3>Pinterest &amp; Social Workflows</h3>
-    <p>Organized boards, keyword-rich pins, and consistent audience reach across social channels.</p>
-  </div>
+<section class="about" id="about"><div class="wrap">
+ <div class="photo"><img src="Polished%20Executive%20Studio%20Portrait.png" alt="Julfiker Rahman Faruk" onerror="this.remove();this.parentNode.textContent='JF'"></div>
+ <div>
+  <h2>I'm Julfiker Rahman Faruk</h2>
+  <p>I am a digital marketer, SEO and website specialist focused on growing brands' online visibility, building clean web experiences and driving steady organic growth.</p>
+  <p>With strong skills in graphic design, branding and accurate data entry, I deliver reliable, detail-oriented results on time. You get clear communication and consistent quality, whether you need SEO-friendly content, Pinterest and Facebook growth, or clean Excel and lead data.</p>
+  <ul class="ticks"><li>Digital &amp; Facebook marketing</li><li>Website &amp; blog SEO</li><li>Pinterest boards &amp; pins</li><li>Data entry &amp; Excel</li></ul>
+  <a class="btn" href="#contact">Contact me</a>
+ </div>
+</div></section>
 
-  <div class="focus-card">
-    <div class="focus-emoji">🎨</div>
-    <h3>Creative &amp; Campaign Assets</h3>
-    <p>Clean visual creatives, review layouts, and structured assets aligned with campaign goals.</p>
-  </div>
+<section id="portfolio"><div class="wrap">
+ <div class="head"><h2>Where I focus my work</h2><p>The niches and workflows I handle most, from strategy to finished assets.</p></div>
+ <div class="focus">
+  <div class="card"><h3>Audience &amp; niche strategy</h3><p>Structured niche targeting across health, home decor, software reviews and business services.</p></div>
+  <div class="card"><h3>SEO &amp; content optimization</h3><p>Search-friendly metadata, clean headings and organic traffic growth for content sites.</p></div>
+  <div class="card"><h3>Structured data &amp; leads</h3><p>Well-organized spreadsheets, verified contact lists and accurate record management.</p></div>
+  <div class="card"><h3>Pinterest &amp; social workflows</h3><p>Organized boards, keyword-rich pins and consistent audience reach across channels.</p></div>
+ </div>
+ <div class="card" style="margin-top:20px;display:flex;gap:24px;align-items:center;justify-content:space-between;flex-wrap:wrap">
+  <div><h3>Creative &amp; campaign assets</h3><p>Clean visual creatives, review layouts and structured assets aligned with your campaign goals.</p></div>
+  <a class="btn" href="#contact">Discuss your project</a>
+ </div>
+</div></section>
 
-  <div class="focus-card focus-cta-card">
-    <div class="focus-emoji">🚀</div>
-    <h3>Let's Grow Your Business</h3>
-    <p>Let's discuss your business goals and marketing requirements.</p>
-    <a href="#contact" class="focus-cta-btn">Contact Me →</a>
-  </div>
-</div>
-    <header>
-        <a href="#home" class="brand-box">
-  <div class="brand-monogram">JF</div>
-  <div class="brand-meta">
-    <div class="brand-role">Digital Marketer</div>
-    <div class="brand-name">Julfiker Rahman Faruk</div>
-    <div class="brand-sub">Digital Marketing | CPA Marketing</div>
-  </div>
-</a>
-        <nav>
-            <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#services">Services</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#portfolio">Portfolio</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
-        </nav>
-        <a href="#contact" class="btn btn-primary">Hire Me →</a>
-    </header>
+<section class="contact" id="contact"><div class="wrap"><div class="box">
+ <h2>Ready to grow your business?</h2>
+ <p>Tell me about your goals and I'll suggest a digital marketing and SEO plan that fits.</p>
+ <div class="cta">
+  <a class="btn" href="https://wa.me/8801726252333">WhatsApp me</a>
+  <a class="btn ghost" href="mailto:farukhossain3462@gmail.com">Email me</a>
+  <a class="btn ghost" href="https://www.facebook.com/profile.php?id=61596622067739">Facebook</a>
+ </div>
+</div></div></section>
+</main>
 
-    <section id="home" class="hero">
-        <div>
-            <div class="hero-badge">
-  <span class="badge-dot"></span>
-  <span>Digital Marketer, SEO &amp; Design</span>
-</div>
-
-<h1 class="hero-title">
-  <span class="hero-role">CPA Marketer</span>
-  <span class="hero-name">Julfiker Rahman Faruk</span>
-</h1>
-
-<div class="hero-subtitle">
-  Digital Marketing | Website SEO | Graphic Design | Pinterest Marketing | Data Entry &amp; Excel
-</div>
-
-<p class="hero-description">
-  I help businesses and creators grow online with targeted ad campaigns, organic SEO optimization, creative graphic design, Pinterest growth strategies and accurate data management.
-</p>
-            <div class="hero-buttons">
-                <a href="#contact" class="btn btn-primary">Hire Me →</a>
-                <a href="#portfolio" class="btn btn-outline">View Portfolio ↓</a>
-            </div>
-            <div class="hero-features">
-                <div>◎ Business Growth</div>
-                <div>♧ Targeted Reach</div>
-                <div>⬡ Accurate Data & SEO</div>
-                <div>◷ On-Time Delivery</div>
-            </div>
-        </div>
-        <div class="hero-image">
-            <!-- আপনার নিজের ছবি আপলোড করলে নিচের লিংক বদলে যেমন: src="profile.png" দিন -->
-            <img src="Formal Corporate Portrait.png" alt="Julfiker Rahman Faruk">
-        </div>
-    </section>
-
-    <div class="grid-3">
-  <!-- 1. Digital & Facebook Marketing -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
-      </svg>
-    </div>
-    <h3>Facebook Marketing &amp; Ads</h3>
-    <p>Page growth, audience targeting, Meta Pixel setup, ad campaign management and performance optimization.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 2. Website & Blog SEO -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <circle cx="11" cy="11" r="8"></circle>
-        <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-        <path d="M8 11h6"></path>
-        <path d="M11 8v6"></path>
-      </svg>
-    </div>
-    <h3>Website SEO</h3>
-    <p>Keyword research, on-page optimization, content structure, and organic search growth for blogs and websites.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 3. Pinterest Marketing -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 2a10 10 0 0 0-3.64 19.31c-.05-.82-.1-2.08.02-2.98.11-.81.72-4.63.72-4.63s-.18-.37-.18-.91c0-.85.5-1.49 1.11-1.49.52 0 .78.39.78.87 0 .53-.34 1.32-.51 2.05-.15.61.31 1.11.91 1.11 1.09 0 1.93-1.15 1.93-2.81 0-1.47-1.06-2.5-2.57-2.5-1.75 0-2.78 1.31-2.78 2.67 0 .53.2 1.1.46 1.41.05.06.06.12.04.18-.05.2-.16.62-.18.71-.03.12-.1.14-.22.09-.82-.38-1.33-1.58-1.33-2.54 0-2.07 1.5-3.97 4.34-3.97 2.28 0 4.05 1.62 4.05 3.79 0 2.26-1.43 4.08-3.41 4.08-.67 0-1.29-.35-1.51-.76l-.41 1.56c-.15.57-.55 1.29-.82 1.72A10 10 0 1 0 12 2z"></path>
-      </svg>
-    </div>
-    <h3>Pinterest Marketing</h3>
-    <p>Niche boards, keyword-rich pins, and consistent pinning workflows to drive organic traffic.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 4. Data Entry & Excel -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <rect x="3" y="3" width="18" height="18" rx="2"></rect>
-        <line x1="3" y1="9" x2="21" y2="9"></line>
-        <line x1="3" y1="15" x2="21" y2="15"></line>
-        <line x1="9" y1="3" x2="9" y2="21"></line>
-        <line x1="15" y1="3" x2="15" y2="21"></line>
-      </svg>
-    </div>
-    <h3>Data Entry &amp; Excel</h3>
-    <p>Clean spreadsheets, lead lists, data formatting, web research, and organized reporting.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 5. Graphic Design & Affiliate Promotion -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M12 19l7-7 3 3-7 7-3-3z"></path>
-        <path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"></path>
-        <path d="M2 2l7.586 7.586"></path>
-        <circle cx="11" cy="11" r="2"></circle>
-      </svg>
-    </div>
-    <h3>Affiliate &amp; Blog Promotion</h3>
-    <p>Review-focused content structure, traffic funnels, visual creatives, and conversion-oriented digital promotion.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-
-  <!-- 6. Campaign Optimization & Analytics -->
-  <div class="card">
-    <div class="icon-box" aria-hidden="true">
-      <svg class="service-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <line x1="18" y1="20" x2="18" y2="10"></line>
-        <line x1="12" y1="20" x2="12" y2="4"></line>
-        <line x1="6" y1="20" x2="6" y2="14"></line>
-      </svg>
-    </div>
-    <h3>Campaign Optimization</h3>
-    <p>Tracking engagement and traffic metrics to refine targeting and improve overall results.</p>
-    <a href="#contact">Get Started →</a>
-  </div>
-</div>
-
-    <section id="about" class="about">
-        <div style="text-align: center;">
-            <!-- দ্বিতীয় ছবির লিংক বা ফাইলের নাম এখানে দিন -->
-            <img src="Polished Executive Studio Portrait.png" alt="About Julfiker Rahman Faruk">
-        </div>
-        <div>
-            <span class="section-tag">— ABOUT ME —</span>
-           <h2 class="about-heading">
-  <span class="about-prefix">I'm</span>
-  <span class="about-name-blue">Julfiker Rahman Faruk</span>
-</h2>
-            <p>I am a Digital Marketer, SEO and Website Development specialist focused on helping brands grow online visibility, build clean web experiences and drive steady organic growth. Supported by strong skills in graphic design, branding and accurate data entry, I deliver reliable, detail-oriented results on time.</p>
-            <p>Whether you need SEO-friendly content, Pinterest and Facebook growth or clean Excel and lead data you can count on clear communication, consistent quality and reliable on-time delivery.</p>
-            <div class="skills-mini">
-                <div class="skill-item">✓ Digital & Facebook Marketing</div>
-                <div class="skill-item">✓ Website & Blog SEO</div>
-                <div class="skill-item">✓ Pinterest Boards & Pins</div>
-                <div class="skill-item">✓ Data Entry & Excel</div>
-            </div>
-            <a href="#contact" class="btn btn-primary">Contact Me →</a>
-        </div>
-    </section>
-
-    <div id="focus-areas-grid" class="portfolio-focus-grid">
-  <div class="portfolio-focus-card">
-    <div class="pfc-icon">🎯</div>
-    <h3>Audience &amp; Niche Strategy</h3>
-    <p>Structured niche targeting across health, home decor, software reviews, and business services.</p>
-  </div>
-
-  <div class="portfolio-focus-card">
-    <div class="pfc-icon">📈</div>
-    <h3>SEO &amp; Content Optimization</h3>
-    <p>Search-friendly metadata, clean headings, and organic traffic growth for content sites.</p>
-  </div>
-
-  <div class="portfolio-focus-card">
-    <div class="pfc-icon">💼</div>
-    <h3>Structured Data &amp; Leads</h3>
-    <p>Well-organized spreadsheets, verified contact/lead lists, and accurate record management.</p>
-  </div>
-
-  <div class="portfolio-focus-card">
-    <div class="pfc-icon">📌</div>
-    <h3>Pinterest &amp; Social Workflows</h3>
-    <p>Organized boards, keyword-rich pins, and consistent audience reach across social channels.</p>
-  </div>
-
-  <div class="portfolio-focus-card">
-    <div class="pfc-icon">🎨</div>
-    <h3>Creative &amp; Campaign Assets</h3>
-    <p>Clean visual creatives, review layouts, and structured assets aligned with campaign goals.</p>
-  </div>
-
-  <div class="portfolio-focus-card pfc-grow-card">
-    <div class="pfc-icon">🚀</div>
-    <h3>Let's Grow Your Business</h3>
-    <p>Let's discuss your business goals and marketing requirements.</p>
-    <a href="#contact" class="pfc-btn">Contact Me →</a>
-  </div>
-</div>
-
-  <a href="https://www.facebook.com/profile.php?id=61596622067739" target="_blank" rel="noopener noreferrer" class="jf-grow-banner-btn">
-    Contact Me on Facebook →
-  </a>
-</div>
-<section class="jf-cta-wrapper">
-  <!-- নীল CTA ব্যানার -->
-  <div class="jf-ready-banner">
-    <div class="jf-ready-text">
-      <h2>Ready to Grow Your Business?</h2>
-      <p>Let's create a digital marketing, SEO, and growth strategy for your business.</p>
-    </div>
-    <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="jf-ready-btn">
-      Contact Me on Facebook →
-    </a>
-  </div>
-
-  <!-- Let's Work Together বার -->
-  <div class="jf-together-section">
-    <div class="jf-together-inner">
-      <div class="jf-together-left">
-        <div class="jf-send-badge" aria-hidden="true">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <line x1="22" y1="2" x2="11" y2="13"></line>
-            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-          </svg>
-        </div>
-        <div>
-          <h3>Let's Work Together</h3>
-          <p>Have a project in mind? Let's discuss how I can help your business.</p>
-        </div>
-      </div>
-
-      <div class="jf-together-btns">
-        <a href="https://wa.me/8801726252333" target="_blank" rel="noopener noreferrer" class="jf-btn-wa">
-          WhatsApp Me →
-        </a>
-        <a href="mailto:farukhossain3462@gmail.com" class="jf-btn-mail">
-          Email Me ✉
-        </a>
-      </div>
-    </div>
-  </div>
-</section>
-        
-  </div>
-</section>
-
-<!-- ডার্ক ফুটার বার (ডান পাশে Facebook, Email, WhatsApp বাটনসহ) -->
-<footer class="jf-site-footer">
-  <div class="jf-footer-inner">
-    <div class="jf-copyright">
-      © 2026 Julfiker Rahman Faruk. All Rights Reserved.
-    </div>
-    <div class="jf-footer-socials" aria-label="Social and Contact Links">
-      <!-- Facebook -->
-      <a href="https://www.facebook.com/profile.php?id=61596622067739" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="jf-social-sq">
-        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M13.5 22v-8.2h2.8l.4-3.2h-3.2V8.5c0-.9.3-1.6 1.6-1.6h1.7V4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.4H8v3.2h2.8V22h2.7z"></path>
-        </svg>
-      </a>
-
-      <!-- Email -->
-      <a href="mailto:farukhossain3462@gmail.com" aria-label="Email" class="jf-social-sq">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-        </svg>
-      </a>
-
-      <!-- WhatsApp -->
-      <a href="https://wa.me/8801726252333" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp" class="jf-social-sq">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
-        </svg>
-      </a>
-    </div>
-  </div>
-    <div class="jf-wide-stack">
-  <!-- ১. নীল ব্যানার (Wide) -->
-  <div class="jf-wide-banner">
-    <div class="jf-wide-banner-text">
-      <h2>Ready to Grow Your Business?</h2>
-      <p>Let's create a digital marketing, SEO, and growth strategy for your business.</p>
-    </div>
-    <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" class="jf-wide-fb-btn">
-      Contact Me on Facebook →
-    </a>
-  </div>
-
-  <!-- ২. Let's Work Together কার্ড (Wide) -->
-  <div class="jf-wide-together-card">
-    <div class="jf-wide-together-left">
-      <div class="jf-wide-plane-icon" aria-hidden="true">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-          <line x1="22" y1="2" x2="11" y2="13"></line>
-          <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
-        </svg>
-      </div>
-      <div>
-        <h3>Let's Work Together</h3>
-        <p>Have a project in mind? Let's discuss how I can help your business.</p>
-      </div>
-    </div>
-
-    <div class="jf-wide-together-actions">
-      <a href="https://wa.me/8801726252333" target="_blank" rel="noopener noreferrer" class="jf-wide-wa-btn">
-        WhatsApp Me →
-      </a>
-      <a href="mailto:farukhossain3462@gmail.com" class="jf-wide-mail-btn">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-          <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
-        </svg>
-        <span>Email Me</span>
-      </a>
-    </div>
-  </div>
-</div>
-</footer>
+<footer><div class="wrap">
+ <span>© 2026 Julfiker Rahman Faruk. All rights reserved.</span>
+ <span><a href="https://www.facebook.com/profile.php?id=61596622067739">Facebook</a><a href="mailto:farukhossain3462@gmail.com">Email</a><a href="https://wa.me/8801726252333">WhatsApp</a></span>
+</div></footer>
 </body>
 </html>
