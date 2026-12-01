@@ -631,6 +631,152 @@
     grid-template-columns: 1fr;
   }
 }
+  .jf-cta-wrapper {
+  max-width: 1140px;
+  margin: 0 auto 48px;
+  padding: 0 5%;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.jf-ready-banner {
+  background: linear-gradient(135deg, #1d8cf8 0%, #2563eb 100%);
+  color: #ffffff;
+  border-radius: 20px;
+  padding: 36px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  box-shadow: 0 14px 30px rgba(37, 99, 235, 0.18);
+}
+
+.jf-ready-text h2 {
+  font-size: clamp(24px, 3vw, 32px);
+  font-weight: 800;
+  margin-bottom: 8px;
+  line-height: 1.2;
+}
+
+.jf-ready-text p {
+  color: rgba(255, 255, 255, 0.9);
+  font-size: 15px;
+  margin: 0;
+}
+
+.jf-ready-btn {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+  background: #ffffff;
+  color: #1d4ed8;
+  font-weight: 700;
+  font-size: 15px;
+  padding: 13px 22px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.jf-ready-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
+}
+
+.jf-together-section {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 20px;
+  padding: 28px 36px;
+}
+
+.jf-together-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.jf-together-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.jf-send-badge {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: #eff6ff;
+  color: #2563eb;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.jf-send-badge svg {
+  width: 22px;
+  height: 22px;
+}
+
+.jf-together-left h3 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 4px;
+}
+
+.jf-together-left p {
+  font-size: 14px;
+  color: #64748b;
+  margin: 0;
+}
+
+.jf-together-btns {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.jf-btn-wa {
+  display: inline-flex;
+  align-items: center;
+  background: #16a34a;
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+
+.jf-btn-mail {
+  display: inline-flex;
+  align-items: center;
+  background: #f1f5f9;
+  color: #0f172a;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 1px solid #e2e8f0;
+}
+
+@media (max-width: 820px) {
+  .jf-ready-banner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 28px 24px;
+  }
+
+  .jf-together-section {
+    padding: 24px 20px;
+  }
+}      
     </style>
 </head>
 <body>
