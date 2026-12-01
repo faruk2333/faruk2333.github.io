@@ -925,7 +925,172 @@
     flex-direction: column;
     align-items: flex-start;
   }
-}      
+}  
+   .jf-wide-stack {
+  width: 100%;
+  max-width: 1200px;
+  margin: 28px auto;
+  padding: 0 20px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ১. ওপরের ওয়াইড নীল ব্যানার */
+.jf-wide-banner {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 36px 40px;
+  border-radius: 18px;
+  background: linear-gradient(90deg, #1d6ef2 0%, #0956d0 100%);
+  box-shadow: 0 14px 28px rgba(13, 86, 208, 0.16);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.jf-wide-banner-text h2 {
+  margin: 0 0 8px 0;
+  font-size: clamp(24px, 3vw, 34px);
+  font-weight: 800;
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.jf-wide-banner-text p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.5;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.jf-wide-fb-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 13px 22px;
+  border-radius: 10px;
+  background-color: #ffffff;
+  color: #1d6ef2;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+  flex-shrink: 0;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* ২. নিচের ওয়াইড Let's Work Together কার্ড */
+.jf-wide-together-card {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 26px 32px;
+  border-radius: 18px;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.jf-wide-together-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.jf-wide-plane-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: #eff6ff;
+  color: #1d70f5;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.jf-wide-plane-icon svg {
+  width: 18px !important;
+  height: 18px !important;
+  max-width: 18px !important;
+  max-height: 18px !important;
+  display: block;
+}
+
+.jf-wide-together-left h3 {
+  margin: 0 0 4px 0;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #0f172a;
+}
+
+.jf-wide-together-left p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #64748b;
+}
+
+.jf-wide-together-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.jf-wide-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 11px 20px;
+  border-radius: 10px;
+  background-color: #16a34a;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.jf-wide-mail-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border-radius: 10px;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.jf-wide-mail-btn svg {
+  width: 15px !important;
+  height: 15px !important;
+  max-width: 15px !important;
+  max-height: 15px !important;
+  display: block;
+}
+
+@media (max-width: 860px) {
+  .jf-wide-banner,
+  .jf-wide-together-card {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 24px 20px;
+  }
+}     
     </style>
 </head>
 <body>
